@@ -397,7 +397,7 @@ class TestSendMessageTool:
                     {
                         "action": "send",
                         "target": "telegram:12345",
-                        "message": f"hello\nMEDIA:{secret}",
+                        "message": f"hello\nMEDIA:/{secret.as_posix()}",
                     }
                 )
             )
